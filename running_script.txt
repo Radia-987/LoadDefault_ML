@@ -1,0 +1,3 @@
+cd LoanDefault
+./venv/Scripts/activate
+python eda.py
